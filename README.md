@@ -26,7 +26,7 @@ A full-stack mobile app built for a population where **1 in 3 LGBTQ+ youth repor
 **Key Features**
 - 🛡️ **Disguise Mode** — one tap transforms the app into a Weather app, Calculator, or Notes list to protect users being monitored
 - 🧠 **Clinical Safety Assessment** — 6-step risk model covering home safety, identity pressure, and mental health, with a crisis interrupt that fires before the assessment completes
-- 🤖 **Context-aware AI Companion** — powered by independent create Ai via Supabase Edge Functions; reads your last 20 journal entries and 30 mood check-ins before every conversation so it responds to *you*, not just your message
+🤖 Context-aware AI Companion — built a custom context pipeline via Supabase Edge Functions using a fine-tuned Llama model; injects your last 20 journal entries and 30 mood check-ins into every conversation so the AI responds to you, not just your message
 - 📍 **Local Resources** — curated LGBTQ+ support directory across all 21 Swedish counties (RFSL, shelters, therapists, legal aid), GPS-filtered
 - 📔 **Journal & Mood Tracking** — daily check-ins with emotional tags, trend visualization, and on-device encrypted storage
 
@@ -36,5 +36,5 @@ A full-stack mobile app built for a population where **1 in 3 LGBTQ+ youth repor
 | :--- | :--- |
 | Mobile | React Native 0.81, Expo SDK 54, TypeScript |
 | Backend | Supabase (Auth, Realtime, PostgreSQL, Edge Functions) |
-| AI | OpenAI GPT-4o-mini, server-proxied via Deno Edge Function |
+| AI | Fine-tuned Llama model, server-proxied via Deno Edge Function |
 | Distribution | EAS Build, App Store (iOS), Google Play (Android) |
