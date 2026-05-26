@@ -15,24 +15,26 @@ I’m a Software Engineer focused on building scalable, type-safe web applicatio
 | **DevOps/Tools** | Git, Docker, CI/CD |
 
 ---
-
 ### 🚀 Featured Work
 
-#### 💰 [Telecom Billing System](https://github.com/LucasEdwa/telecom-billing-system)
-*A high-precision billing engine designed to handle telecom service cycles.*
-* **Key Tech:** Node.js, TypeScript, PostgreSQL.
-* **Challenge:** Ensuring data integrity and precision during complex financial calculations.
-* **Outcome:** A modular system that automates invoice generation and payment tracking.
+#### [HomeWithin](https://github.com/LucasEdwa/Homewithin) — LGBTQ+ Safety & Support App (iOS & Android)
 
-#### 🌐 Open Source & Community
-I stay on the cutting edge by participating in the development of the tools I use.
-* **Next.js Ecosystem:** Actively involved in reporting and discussing edge-case bugs in Next.js 15+ to help stabilize the framework for the community.
-* **Continuous Learning:** Deep-diving into React 19 Server Components and advanced performance optimization.
+> *A safe space for LGBTQ+ people in Sweden — when home isn't always safe.*
 
+A full-stack mobile app built for a population where **1 in 3 LGBTQ+ youth report experiencing violence or threats at home**. HomeWithin bridges the gap between crisis and professional care — available at 2am, no real name required, no appointment needed.
 
-### 🤝 Connect with me
-- **Portfolio:** [webslucasdev.com](https://webslucasdev.com)
-- **LinkedIn:** [lucas-eduardo-361876183](https://www.linkedin.com/in/lucas-eduardo-361876183/)
-- **Email:** [lucas.eduardo2070@gmail.com](mailto:lucas.eduardo2070@gmail.com)
+**Key Features**
+- 🛡️ **Disguise Mode** — one tap transforms the app into a Weather app, Calculator, or Notes list to protect users being monitored
+- 🧠 **Clinical Safety Assessment** — 6-step risk model covering home safety, identity pressure, and mental health, with a crisis interrupt that fires before the assessment completes
+- 🤖 **Context-aware AI Companion** — powered by independent create Ai via Supabase Edge Functions; reads your last 20 journal entries and 30 mood check-ins before every conversation so it responds to *you*, not just your message
+- 📍 **Local Resources** — curated LGBTQ+ support directory across all 21 Swedish counties (RFSL, shelters, therapists, legal aid), GPS-filtered
+- 📔 **Journal & Mood Tracking** — daily check-ins with emotional tags, trend visualization, and on-device encrypted storage
 
-*"Building the web, one bug report and one commit at a time."*
+**Tech Stack**
+
+| Layer | Tools |
+| :--- | :--- |
+| Mobile | React Native 0.81, Expo SDK 54, TypeScript |
+| Backend | Supabase (Auth, Realtime, PostgreSQL, Edge Functions) |
+| AI | OpenAI GPT-4o-mini, server-proxied via Deno Edge Function |
+| Distribution | EAS Build, App Store (iOS), Google Play (Android) |
