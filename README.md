@@ -38,3 +38,18 @@ A full-stack mobile app built for a population where **1 in 3 LGBTQ+ youth repor
 | Backend | Supabase (Auth, Realtime, PostgreSQL, Edge Functions) |
 | AI | Fine-tuned Llama model, server-proxied via Deno Edge Function |
 | Distribution | EAS Build, App Store (iOS), Google Play (Android) |
+
+---
+
+#### [Stegbolaget](https://stegbolaget.com) — Rental & Sales Platform in Production
+
+The whole system for a Swedish company that rents out and sells ladders, scaffolding and work platforms: web shop, staff back office, payments (card, Swish, Klarna) and Fortnox invoicing, on React, TypeScript, Supabase (PostgreSQL + Edge Functions). The code is the client's and stays private, so two of its core mechanisms are written up as case studies with runnable code:
+
+- 💰 **[Exact-öre pricing & Swedish VAT](https://github.com/LucasEdwa/stegbolaget-pricing-case-study)** — one rounding module shared by the web shop, back office, server checkout and database; VAT per line in integer öre; lossless gross → net; a lint ratchet that keeps it that way
+- 🔒 **[Preventing double bookings](https://github.com/LucasEdwa/stegbolaget-availability-case-study)** — PostgreSQL triggers with date-overlap rules and per-item advisory locks, so two requests in the same millisecond can't book the same equipment; includes a script that reproduces the race and the fix
+
+---
+
+### 🤖 [Claude Code Skills](https://github.com/LucasEdwa/claude-skills)
+
+38 custom skills I wrote to encode how I build software with AI: the full web (React/Next.js) and mobile (React Native/Expo) lifecycle, SaaS multi-tenancy and security, and Swedish commerce integrations (VAT, Fortnox, Google Merchant Center, GA4).
