@@ -52,4 +52,4 @@ The whole system for a Swedish company that rents out and sells ladders, scaffol
 
 ### 🤖 [Claude Code Skills](https://github.com/LucasEdwa/claude-skills)
 
-38 custom skills I wrote to encode how I build software with AI: the full web (React/Next.js) and mobile (React Native/Expo) lifecycle, SaaS multi-tenancy and security, and Swedish commerce integrations (VAT, Fortnox, Google Merchant Center, GA4).
+41 custom skills I wrote to encode how I build software with AI: the full web (React/Next.js) and mobile (React Native/Expo) lifecycle, Python backends and ML (FastAPI, scikit-learn, LLM apps), SaaS multi-tenancy and security, and Swedish commerce integrations (VAT, Fortnox, Google Merchant Center, GA4).
